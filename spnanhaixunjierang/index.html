@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp男孩训诫_纪律成长训练_男孩行为规范</title>
+<meta name="description" content="sp男孩训诫是面向家长与青少年的纪律成长训练体系，通过规则约定、日常打卡、情景模拟与正向反馈，帮助男孩建立自我约束与责任意识。">
+<meta name="keywords" content="sp男孩训诫,男孩行为规范,纪律成长训练,自我约束,青少年教育">
+<meta property="og:title" content="sp男孩训诫_纪律成长训练_男孩行为规范">
+<meta property="og:description" content="以规则、陪伴与复盘为核心的男孩纪律成长训练，帮助孩子形成稳定的自我约束习惯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.sptraining.example/">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#2e3d4d;
+  --muted:#5b6b7c;
+  --line:#dbe4ee;
+  --bg:#f5f8fb;
+  --bg-alt:#eef4fa;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-2:#2f8fbf;
+  --brand-3:#0f3f61;
+  --accent:#c9762b;
+  --accent-soft:#fdf2e4;
+  --ok:#2e8b6b;
+  --shadow:0 10px 30px rgba(22,32,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-3);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--brand-2);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:#cfe6f6;color:var(--brand-3);}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:4.2rem;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-3);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .72rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--bg-alt);color:var(--brand-3);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;width:2.9rem;height:2.6rem;
+  border:1px solid var(--line);background:#fff;border-radius:12px;
+  cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink-soft);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 88% -10%,#dcecf8 0%,rgba(220,236,248,0) 62%),
+    linear-gradient(160deg,#ffffff 0%,#eef4fa 100%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#8a4f14;
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  padding:.32rem .8rem;border-radius:999px;border:1px solid #f0dcc0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.4vw,2.72rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+}
+.hero p.lead{font-size:1.06rem;color:var(--muted);max-width:38rem;margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,139,.24);}
+.btn-primary:hover{background:var(--brand-3);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-3);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-3);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-3);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--muted);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .9rem;border-top:1px solid var(--line);background:#fbfdff;}
+
+/* Section base */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.95rem);line-height:1.35;margin:.4rem 0 .6rem;
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.section-head p{color:var(--muted);margin:0;}
+.tagline{font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:.14em;text-transform:uppercase;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(22,32,43,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d9ea;}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem;color:var(--brand-3);}
+.card p{margin:0;color:var(--muted);font-size:.95rem;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.9rem;
+}
+
+/* Feature list */
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.feature-list li{
+  position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.96rem;
+}
+.feature-list li::before{
+  content:"";position:absolute;left:.2rem;top:.62em;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--brand-2);
+}
+
+/* Modules */
+.modules{background:var(--bg-alt);border-block:1px solid var(--line);}
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-input{
+  flex:1 1 14rem;min-width:12rem;padding:.65rem .95rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.module-card{display:flex;flex-direction:column;gap:.5rem;}
+.module-card .meta{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em;}
+.module-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-3);}
+.icon-btn.liked{background:#fdeaea;border-color:#f0b9b9;color:#b23a3a;}
+.icon-btn.saved{background:#eaf5ef;border-color:#b6dfc8;color:#2e8b6b;}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;
+}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:16/10;object-fit:cover;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-3);}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline strong{display:block;color:var(--brand-3);font-size:.98rem;}
+.timeline span{font-size:.86rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em;}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink-soft);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#eaf4fb;border-radius:22px;padding:2.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:.2rem 0 .7rem;font-size:1.7rem;}
+.cta-band p{color:#c6dcec;margin:0 0 1.2rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn-light{background:#fff;color:var(--brand-3);}
+.btn-light:hover{background:#e6f0f8;color:var(--brand-3);text-decoration:none;transform:translateY(-2px);}
+.btn-outline{background:transparent;color:#eaf4fb;border-color:rgba(255,255,255,.5);}
+.btn-outline:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+
+/* Footer */
+.site-footer{background:#12202c;color:#b8c9d8;padding:2.8rem 0 1.2rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:.4rem 0;color:#9fb4c6;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c5d6e4;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8ba2b5;
+}
+.footer-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;}
+.footer-tags span{
+  font-size:.78rem;background:rgba(255,255,255,.08);border-radius:999px;padding:.2rem .65rem;color:#b8c9d8;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12202c;color:#eaf4fb;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,25,35,.55);display:none;place-items:center;
+  padding:1rem;z-index:80;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .7rem;color:var(--brand-3);}
+.modal p{color:var(--muted);font-size:.94rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-family:inherit;font-size:.94rem;margin-bottom:.8rem;color:var(--ink);background:#fbfdff;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{padding:.7rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.6rem;}
+  .hero-stats{gap:1.1rem;}
+  .stat strong{font-size:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">sp男孩<span>训诫</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">体系概览</a></li>
+        <li><a href="#value">核心理念</a></li>
+        <li><a href="#modules">训练模块</a></li>
+        <li><a href="#path">成长路径</a></li>
+        <li><a href="#routine">日常规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">纪律成长 · 家校协同</span>
+        <h1>sp男孩训诫：让规则成为男孩成长的内驱力</h1>
+        <p class="lead">
+          sp男孩训诫不是简单的管束，而是一套围绕“约定—执行—复盘—激励”循环展开的行为规范训练。
+          我们为家庭与学校提供可落地的男孩纪律成长方案，帮助孩子在清晰的边界中建立自我约束、
+          责任感与稳定的情绪表达方式，让每一次纠正都指向更成熟的自己。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">查看训练模块</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12年</strong><span>行为规范实践积累</span></div>
+          <div class="stat"><strong>8大模块</strong><span>覆盖家庭与校园场景</span></div>
+          <div class="stat"><strong>30天</strong><span>一个完整习惯周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="男孩在书桌前认真完成每日行为规范打卡任务" loading="lazy">
+        <figcaption>每日打卡表：把抽象要求变成可看见的进度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心理念 -->
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Core Value</span>
+        <h2>sp男孩训诫的核心理念：边界清晰，态度温和</h2>
+        <p>男孩行为规范的关键不在于声量，而在于一致性。规则被清晰说明、被稳定执行、被认真复盘，孩子才会把外部要求转化为自我约束。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">规</div>
+          <h3>规则先于情绪</h3>
+          <p>在sp男孩训诫开始之前，先与孩子共同确认三条底线与对应的后果。规则写下来、贴出来，执行时只谈约定，不谈情绪，孩子对纪律成长训练就不会产生对抗心理。</p>
+        </article>
+        <article class="card">
+          <div class="icon">稳</div>
+          <h3>一致优于严厉</h3>
+          <p>一次重罚不如十次稳定。男孩行为规范依赖长期一致的反馈节奏：同样的行为对应同样的结果，孩子才能形成可预期的判断，这也是自我约束真正生成的前提。</p>
+        </article>
+        <article class="card">
+          <div class="icon">复</div>
+          <h3>复盘带来改变</h3>
+          <p>每次纠正之后留出十分钟复盘时间，让孩子自己说出“当时怎么想、下次怎么做”。纪律成长训练的价值，最终体现在孩子愿意主动修正，而不是被动服从。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.2rem;">
+        <article class="card">
+          <h3>家长角色：稳定的引导者</h3>
+          <p>家长在sp男孩训诫中更像教练：提前说明目标、过程中减少指责、结束时给出具体反馈。把“你怎么又这样”换成“这一步你会怎么做”，男孩行为规范才有可操作性。</p>
+          <ul class="feature-list">
+            <li>每天固定十分钟沟通，只讨论一件事</li>
+            <li>表扬要具体到行为和努力，而非笼统夸赞</li>
+            <li>纠正时控制在三句话内，避免翻旧账</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>学校角色：可比较的班级规范</h3>
+          <p>校园是纪律成长训练的重要场域。统一的课堂规则、作业提交节点与同伴协作约定，能让男孩在不同环境中保持一致的行为标准，避免出现“换地方就换一套做法”。</p>
+          <ul class="feature-list">
+            <li>课堂发言与作业提交有明确时间节点</li>
+            <li>小组任务分配责任到人，便于追溯</li>
+            <li>每月一次班级复盘，公开表扬具体进步</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 训练模块 -->
+  <section class="modules" id="modules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Training Modules</span>
+        <h2>八大训练模块：覆盖男孩行为规范的日常场景</h2>
+        <p>按场景分类的纪律成长训练内容，可通过关键词搜索或标签筛选快速定位。每个模块都配有可执行的打卡工具与复盘表。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input class="search-input" id="moduleSearch" type="search" placeholder="搜索模块，例如：作业、情绪、作息" aria-label="搜索训练模块">
+        <div class="chips" id="moduleChips" role="group" aria-label="按标签筛选模块">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="家庭" aria-pressed="false">家庭</button>
+          <button class="chip" data-tag="校园" aria-pressed="false">校园</button>
+          <button class="chip" data-tag="习惯" aria-pressed="false">习惯</button>
+          <button class="chip" data-tag="情绪" aria-pressed="false">情绪</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="moduleGrid">
+        <article class="card module-card" data-tags="家庭 习惯" data-title="作息与生活规律训练">
+          <span class="meta">家庭 · 习惯</span>
+          <h3>作息与生活规律训练</h3>
+          <p>固定起床、就寝与电子设备使用时段，用作息表替代口头提醒。连续打卡二十一天后，孩子对自己的时间安排会形成稳定的自我约束。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">36</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="家庭 习惯" data-title="作业与学习任务管理">
+          <span class="meta">家庭 · 习惯</span>
+          <h3>作业与学习任务管理</h3>
+          <p>把作业拆成二十分钟的小单元，完成一个打一个勾。男孩行为规范在学习场景中体现为“开始得及时、结束得完整”，而不是时长堆砌。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">52</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="情绪 家庭" data-title="情绪识别与冲动控制">
+          <span class="meta">情绪 · 家庭</span>
+          <h3>情绪识别与冲动控制</h3>
+          <p>教男孩给情绪命名，并约定一个“暂停手势”。当冲突升级时先暂停三分钟再沟通，纪律成长训练因此从惩罚转向自我管理。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">41</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="校园 习惯" data-title="课堂参与与发言规范">
+          <span class="meta">校园 · 习惯</span>
+          <h3>课堂参与与发言规范</h3>
+          <p>包括举手等待、倾听不打断、回答问题说清要点三项训练。规则简单但反馈明确，孩子会更快理解自我约束与尊重他人之间的关系。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">28</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="校园 家庭" data-title="同伴冲突与合作解决">
+          <span class="meta">校园 · 家庭</span>
+          <h3>同伴冲突与合作解决</h3>
+          <p>学习描述事实、表达感受、提出请求三步沟通法，并在小组任务中轮流承担记录与汇报角色，让男孩行为规范落到具体行动。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">33</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="习惯 家庭" data-title="物品整理与空间管理">
+          <span class="meta">习惯 · 家庭</span>
+          <h3>物品整理与空间管理</h3>
+          <p>书包、书桌与衣柜每日一次归位。整理的稳定程度往往与专注力同步提升，这也是sp男孩训诫中最容易被忽略却最见效的一环。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">24</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="情绪 校园" data-title="失败与挫折的复盘练习">
+          <span class="meta">情绪 · 校园</span>
+          <h3>失败与挫折的复盘练习</h3>
+          <p>考砸、比赛失利或与人发生矛盾后，用固定三问完成复盘：发生了什么、我承担了什么、下一步改什么。纪律成长训练由此延伸到抗压能力。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">47</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card module-card" data-tags="家庭 情绪" data-title="家庭责任与家务分工">
+          <span class="meta">家庭 · 情绪</span>
+          <h3>家庭责任与家务分工</h3>
+          <p>每周承担两项固定家务并签署完成确认。责任感的形成依赖可验证的付出，男孩行为规范在家务场景中最为具体、最易坚持。</p>
+          <div class="module-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 有用 <span class="count">30</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的模块，试试更短的关键词，或切换标签查看全部内容。</p>
+    </div>
+  </section>
+
+  <!-- 成长路径 -->
+  <section id="path">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Growth Path</span>
+        <h2>成长路径：四个阶段的纪律成长训练安排</h2>
+        <p>从建立共识到形成习惯，sp男孩训诫按照可承受的节奏推进。每个阶段只聚焦一到两个关键行为，避免一次性要求过多。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="timeline">
+            <li>
+              <span>阶段一</span>
+              <strong>建立共识：把规则说清楚</strong>
+              <p>与孩子共同商定三条底线和一项奖励，写成简短约定书。此阶段不急于纠正，重点在于让孩子认同规则来自共同决定，而非单方面指令。</p>
+            </li>
+            <li>
+              <span>阶段二</span>
+              <strong>稳定执行：让反馈可预期</strong>
+              <p>连续二十一天执行同一套反馈方式，家长避免临时加码。男孩行为规范在一致性中生效，孩子会逐渐学会预判自己行为的后果，自我约束随之出现。</p>
+            </li>
+            <li>
+              <span>阶段三</span>
+              <strong>主动复盘：从被管到自管</strong>
+              <p>每周固定一次复盘会，由孩子先讲本周最有进步的一件事与最想改的一件事。纪律成长训练的目标在此阶段从外部控制转向内在驱动。</p>
+            </li>
+            <li>
+              <span>阶段四</span>
+              <strong>迁移扩展：把规范带入新场景</strong>
+              <p>将已形成的习惯迁移到校园、社团与家庭出行等新环境，检验规则的稳定性。能自然保持行为规范，才算真正完成一轮sp男孩训诫。</p>
+            </li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80" alt="家长与男孩对照约定表讨论本周行为规范复盘内容" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常规范 -->
+  <section id="routine">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Daily Routine</span>
+        <h2>日常规范：一天中的四个关键节点</h2>
+        <p>把男孩行为规范嵌入一天的固定节奏中，减少临时争执。以下四个节点是纪律成长训练中最高频、也最容易出效果的场景。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>清晨：启动与准备</h3>
+          <p>起床后五分钟完成洗漱与物品检查，家长只做一次提醒。把清晨的节奏固定下来，孩子对时间的敏感度会明显提升，自我约束也随之增强。</p>
+        </article>
+        <article class="card">
+          <h3>放学：过渡与作业</h3>
+          <p>放学后先休息二十分钟，再进入作业时段。作业按小单元推进并逐项打勾，完成质量比完成速度更重要，这也是sp男孩训诫在家中最常被验证的部分。</p>
+        </article>
+        <article class="card">
+          <h3>傍晚：家务与运动</h3>
+          <p>承担一到两项家务，并保证每天三十分钟户外活动。身体的活动量与情绪稳定性直接相关，纪律成长训练需要体力与情绪的双重释放。</p>
+        </article>
+        <article class="card">
+          <h3>睡前：复盘与道别</h3>
+          <p>用两句话完成一天收尾：今天做得好的一件事、明天想改进的一件事。简短复盘让男孩行为规范不断被强化，也让亲子关系保持温度。</p>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.3rem;">
+        <article class="card">
+          <h3>打卡工具</h3>
+          <p>纸质打卡表贴在书桌侧面，每天完成项目由孩子自己画勾，家长只在周末确认一次。</p>
+        </article>
+        <article class="card">
+          <h3>奖励机制</h3>
+          <p>以周为单位兑换，奖励偏向亲子活动或兴趣时间，避免单一物质激励削弱内在动力。</p>
+        </article>
+        <article class="card">
+          <h3>沟通方式</h3>
+          <p>批评控制在三句话内，表扬要说出具体行为和努力过程，帮助孩子建立清晰的自我评价标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问题：关于sp男孩训诫的实践疑问</h2>
+        <p>以下问题来自家庭与学校在实际执行纪律成长训练时的常见困惑，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>sp男孩训诫是否等同于严格禁止一切娱乐？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            并非如此。纪律成长训练强调的是明确的时间边界与优先级，而不是取消娱乐。男孩行为规范中，娱乐时间需要被安排在不影响作息与作业的固定时段内，孩子知道自己在什么时候可以放松，反而更容易配合。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>孩子抵触规则时应该如何处理？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            先处理情绪，再处理规则。可以暂停讨论十分钟，等情绪降温后回到约定本身，只讨论“这条规则要不要保留、代价是什么”。把决策权部分交还给孩子，是sp男孩训诫中最有效的化解方式之一。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>家长之间标准不一致怎么办？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            成人之间先达成一致，再面对孩子。建议每周花十五分钟对齐本周的一到两条重点，避免现场争执。男孩行为规范之所以能长期坚持，靠的是成人背后被协调过的统一立场。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断一项训练是否有效？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            看孩子是否在少提醒的情况下完成，看复盘时能否说出自己的问题，看新场景中是否保持同样的做法。自我约束能力提升后，纪律成长训练的外部干预可以逐步减少。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>学校与家庭如何保持同一步调？</span>
+            <span class="sign">+</span>
+          </button>
+          <div class="faq-a">
+            建议建立一份共享的周记录表，由孩子自己填写课堂表现与家中打卡情况，家长与老师每月沟通一次。正向反馈与需要改进的地方同步呈现，能避免信息割裂造成的误解。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从今晚的一次复盘开始</h2>
+          <p>不需要复杂工具，一张打卡表、三条约定、每天十分钟沟通，就足以启动一轮完整的sp男孩训诫。把纪律成长训练变成家庭共识，孩子的变化会比预期来得更早。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" id="openReport">提交反馈</button>
+          <button class="btn btn-outline" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>sp男孩训诫</h3>
+        <p>专注于男孩行为规范与纪律成长训练的实践体系，为家庭与学校提供可执行、可复盘的日常训练方案。</p>
+        <div class="footer-tags">
+          <span>男孩行为规范</span>
+          <span>纪律成长训练</span>
+          <span>自我约束</span>
+        </div>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">体系概览</a></li>
+          <li><a href="#value">核心理念</a></li>
+          <li><a href="#modules">训练模块</a></li>
+          <li><a href="#path">成长路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实践内容</h3>
+        <ul>
+          <li><a href="#routine">日常规范</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#modules">打卡工具</a></li>
+          <li><a href="#path">复盘流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>邮箱：hello@sptraining.example</p>
+        <p>服务时间：工作日 9:00–18:00</p>
+        <p>更新日期：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 sp男孩训诫 · 纪律成长训练内容实践平台</span>
+      <span>关键词：sp男孩训诫 / 男孩行为规范 / 纪律成长训练</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈与建议</h3>
+    <p>填写你在执行男孩行为规范训练时遇到的问题，我们会整理成下一轮复盘参考。</p>
+    <form id="reportForm">
+      <label for="reportType" style="font-size:.86rem;color:var(--muted);">反馈类型</label>
+      <input id="reportType" name="type" type="text" placeholder="例如：作业时段冲突处理">
+      <label for="reportDetail" style="font-size:.86rem;color:var(--muted);">详细描述</label>
+      <textarea id="reportDetail" name="detail" rows="4" placeholder="简单写下场景、当时的做法与孩子的反应"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 模块搜索与标签筛选 */
+  var search = document.getElementById('moduleSearch');
+  var chips = document.querySelectorAll('#moduleChips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#moduleGrid .module-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOK = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var queryOK = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var visible = tagOK && queryOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    emptyHint.style.display = shown ? 'none' : 'block';
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已标记为对该模块有用');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已收藏该训练模块');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if(first){ first.focus(); }
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  document.getElementById('openReport').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('反馈已提交，感谢你的实践记录');
+    this.reset();
+  });
+
+  /* 当前导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + entry.target.id;
+            a.setAttribute('aria-current', match ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"sp男孩训诫",
+      "url":"https://www.sptraining.example/",
+      "inLanguage":"zh-CN",
+      "description":"面向家庭与学校的男孩行为规范与纪律成长训练实践体系。"
+    },
+    {
+      "@type":"Organization",
+      "name":"sp男孩训诫",
+      "url":"https://www.sptraining.example/",
+      "email":"hello@sptraining.example",
+      "description":"提供男孩行为规范、自律习惯养成与情绪管理训练方案的实践平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"sp男孩训诫是否等同于严格禁止一切娱乐？",
+          "acceptedAnswer":{"@type":"Answer","text":"纪律成长训练强调明确的时间边界与优先级，而不是取消娱乐。娱乐时间应安排在不影响作息与作业的固定时段内。"}
+        },
+        {
+          "@type":"Question",
+          "name":"孩子抵触规则时应该如何处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"先处理情绪再处理规则，暂停讨论十分钟后回到约定本身，讨论规则是否保留以及代价是什么。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何判断一项训练是否有效？",
+          "acceptedAnswer":{"@type":"Answer","text":"观察孩子是否在少提醒的情况下完成，复盘时能否说出自己的问题，以及在新场景中是否保持同样的做法。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
